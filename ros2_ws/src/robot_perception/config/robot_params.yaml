@@ -1,0 +1,14 @@
+sonar_processor_node:
+  ros__parameters:
+    use_sim_time: true
+    sonars:
+      frontal:
+        topic: "/sonar/frontal"
+        frame_id: "sonar_front_link"
+        xyz: [0.0993, 0.0, 0.035]     # Exemplo centrado (0.1986 / 2 = 0.0993 m)
+        rpy: [0.0, 0.0, 0.0]          # 0 rad (aponta para +X)
+      traseiro:
+        topic: "/sonar/traseiro"
+        frame_id: "sonar_rear_link"
+        xyz: [-0.0993, 0.0, 0.035]    # Distância total entre sensores = 0.1986 m
+        rpy: [0.0, 0.0, 3.14159265]   # pi rad = 180 graus (aponta para -X)
